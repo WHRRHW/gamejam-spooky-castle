@@ -1,0 +1,11 @@
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Unity player/runtime logs and crash dumps
+*.log
+*.dmp
+Crashes/
+
